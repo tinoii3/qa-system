@@ -1,19 +1,5 @@
 # QA System: ค้นผลทดสอบตาม Serial Number
 
-```
-backend/
-  cmd/server/          เปิด API และหน้า QA (พอร์ต 8080)
-  cmd/seed/            นำ fixtures/seed.json เข้าฐานข้อมูล
-  internal/store/      SQL ทั้งหมด (schema.sql, การบันทึกรอบ, บันทึกของ QA)
-  internal/api/        HTTP handler และการตรวจข้อมูลเข้า พร้อม api_test.go
-web/src/               หน้า QA (App.tsx, api.ts, format.ts)
-web/dist/              หน้า QA ที่ build แล้ว (Go เสิร์ฟไฟล์ชุดนี้)
-fixtures/              seed.json, retry.json, conflict.json, new-run.json
-fixtures/clips/        leak-017.mp4, leak-018.mp4 (ในภาพมีรหัสรอบ สถานี และผล)
-fixtures/late-clips/   leak-019.mp4 สำหรับสาธิตกรณีคลิปมาถึงทีหลัง
-scripts/concurrent.sh  ส่งรอบใหม่เดียวกันสองคำขอพร้อมกัน
-```
-
 ---
 
 ## 1. run project
