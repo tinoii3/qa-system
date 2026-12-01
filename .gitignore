@@ -1,0 +1,6 @@
+web/node_modules/
+# web/dist is committed on purpose so the app runs without Node.js
+backend/server
+backend/seed
+*.exe
+.DS_Store

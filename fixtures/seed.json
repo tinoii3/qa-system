@@ -1,0 +1,26 @@
+[
+  {
+    "station_id": "LEAK-01",
+    "event_id": "017",
+    "serial_number": "CT-2048",
+    "tested_at": "2026-11-20T09:12:00+07:00",
+    "result": "FAIL",
+    "clip_file": "leak-017.mp4"
+  },
+  {
+    "station_id": "LEAK-01",
+    "event_id": "018",
+    "serial_number": "CT-2048",
+    "tested_at": "2026-11-20T09:19:00+07:00",
+    "result": "PASS",
+    "clip_file": "leak-018.mp4"
+  },
+  {
+    "station_id": "VIS-02",
+    "event_id": "017",
+    "serial_number": "CT-2049",
+    "tested_at": "2026-11-20T10:05:00+07:00",
+    "result": "PASS",
+    "clip_file": null
+  }
+]
